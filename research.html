@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Zhenglin Chen</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=IBM+Plex+Sans:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="site-name" href="index.html">zhenglin's little corner</a>
+<nav aria-label="Main navigation">
+<a href="index.html">home</a>
+<a href="research.html" aria-current="page">research</a>
+<a href="papers.html">papers</a>
+<a href="notes.html">notes</a>
+<a href="cv.html">cv</a>
+</nav>
+</header>
+<main>
+
+<h1>Research</h1>
+<section><h2>Phylogenetic comparative methods</h2>
+<p>During my 10+ years at BNU, I did some meta-analyses looking for relationships between biological traits and genomic features, and tried to understand why these relationships exist.</p>
+<p>Most of my PhD, however, was spent working on phylogenetic comparative methods. I led the development of two methods and their associated software packages, PICODGC and ROBPVRU.</p>
+<h3>PICODGC</h3>
+<p>PICODGC builds on phylogenetically independent contrasts (PIC) by incorporating outlier detection and nonparametric tests to identify potential large evolutionary jumps in biological traits.</p>
+<p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR, developed by my colleague Yuki (who, despite the name, is not Japanese).</p>
+<h3>ROBPVRU</h3>
+<p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
+<p>First, conventional PVR may overlook phylogenetic autocorrelation in predictor variables. To address this, we developed PVRU, which takes the union of the phylogenetic eigenvector sets selected for both response and predictor variables.</p>
+<p>Second, evolutionary jumps under certain extreme phylogenetic tree structures can have a substantial influence on estimated relationships. ROBPVRU addresses this problem by replacing ordinary least-squares regression with robust regression.</p>
+</section>
+<section><h2>Biomedical research</h2>
+<p>I spent about a year in industry as an intern, during which I became quite interested in biomedical research. I systematically explored several areas of multi-omics analysis and worked on a few related projects.</p>
+<p>I particularly enjoy digging through omics data to identify important genes and pathways. Whether it&#x27;s finding potential therapeutic targets or figuring out the molecular mechanisms of a disease, I get the same sense of satisfaction that a detective might get from tracking down a suspect.</p>
+<p>I&#x27;ll be spending more time on biomedical research during my upcoming postdoc at LSUHSC.</p>
+</section>
+<section><h2>Method development</h2>
+<p>Apart from analyzing omics data, I&#x27;m also interested in improving existing computational methods and developing new ones.</p>
+<p>In the long run, I&#x27;d like to combine what I learned during my PhD about phylogenetics, statistics, and method development with the computational problems we encounter in omics research.</p>
+<p>My short-term goal is to get comfortable with Bayesian inference.</p>
+<p>I&#x27;m also interested in deep learning in omics and genomics. However, my attempts to learn deep learning have been rather on and off, so for now, it remains an interest rather than a skill.</p>
+</section>
+<section><h2>AI for Science</h2>
+<p>I&#x27;m both excited and anxious about AI4S.</p>
+<p>On the one hand, I really enjoy how much AI has accelerated my daily work and learning. On the other hand, the seemingly endless potential of foundation models makes me wonder whether I&#x27;ll eventually be replaced by AI and lose my job.</p>
+<p>Perhaps I&#x27;m not thinking big enough. My PhD advisor, Prof. Niu, is already considering becoming AI&#x27;s pet dog.</p>
+</section>
+</main>
+<footer>© 2026 Zhenglin Chen</footer>
+</body>
+</html>
