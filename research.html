@@ -25,8 +25,9 @@
 <p>During my 10+ years at BNU, I did some meta-analyses looking for relationships between biological traits and genomic features, and tried to understand why these relationships exist.</p>
 <p>Most of my PhD, however, was spent working on phylogenetic comparative methods. I led the development of two methods and their associated software packages, PICODGC and ROBPVRU.</p>
 <h3><a href="https://academic.oup.com/sysbio/article/76/1/71/8512290">PICODGC</a></h3>
-<p>PICODGC builds on phylogenetically independent contrasts (PIC) by incorporating outlier detection and nonparametric tests to identify potential large evolutionary jumps in biological traits.</p>
-<figure class="picodgc-figure">
+<div class="research-project">\n<div>\n<p>PICODGC builds on phylogenetically independent contrasts (PIC) by incorporating outlier detection and nonparametric tests to identify potential large evolutionary jumps in biological traits.</p>
+<p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR (<a href="https://www.biorxiv.org/lookup/doi/10.64898/2026.10.12.758557">article</a> / <a href="https://github.com/Dreabder/patchASR">github</a>), developed by my colleague Yuki (not Japanese).</p>
+</div>\n<figure class="picodgc-figure">
   <div class="picodgc-panels">
     <svg viewBox="0 0 300 170" role="img" aria-labelledby="jump-title jump-desc">
       <title id="jump-title">A jump on an internal branch</title>
@@ -59,12 +60,11 @@
   </div>
   <figcaption>Illustration. PIC turns the difference between sister lineages into a contrast. A large jump in both traits can yield one extreme point that dominates Pearson correlation. When PICODGC flags an influential outlier, it uses Spearman’s rank-based test so the jump’s magnitude has less influence on the inferred association.</figcaption>
 </figure>
-<p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR (<a href="https://www.biorxiv.org/lookup/doi/10.64898/2026.10.12.758557">article</a> / <a href="https://github.com/Dreabder/patchASR">github</a>), developed by my colleague Yuki (not Japanese).</p>
-<h3 id="robpvru"><a href="https://doi.org/10.1093/evolut/qpag050">ROBPVRU</a></h3>
-<p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
+</div>\n<h3 id="robpvru"><a href="https://doi.org/10.1093/evolut/qpag050">ROBPVRU</a></h3>
+<div class="research-project">\n<div>\n<p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
 <p>First, conventional PVR may overlook phylogenetic autocorrelation in predictor variables. To address this, we developed PVRU, which takes the union of the phylogenetic eigenvector sets selected for both response and predictor variables.</p>
 <p>Second, evolutionary jumps under certain extreme phylogenetic tree structures can have a substantial influence on estimated relationships. ROBPVRU addresses this problem by replacing ordinary least-squares regression with robust regression.</p>
-<figure class="robpvru-figure">
+</div>\n<figure class="robpvru-figure">
   <p class="robpvru-equation" aria-label="Y equals beta zero plus beta one times X plus a weighted sum of eigenvectors in the union plus epsilon">
     <i>Y</i> = β₀ + β₁<i>X</i> + ∑<sub><i>j</i> ∈ <i>E</i><sub>XY</sub></sub> γ<sub><i>j</i></sub><i>e</i><sub><i>j</i></sub> + ε
   </p>
@@ -85,7 +85,7 @@
   </svg>
   <figcaption><i>E</i><sub>XY</sub> = <i>E</i><sub>Y</sub> ∪ <i>E</i><sub>X</sub> is the set of phylogenetic eigenvectors included in the robust regression. Each shared eigenvector enters the model once.</figcaption>
 </figure>
-</section>
+</div>\n</section>
 <section><h2>Biomedical research</h2>
 <p>I spent about a year in industry as an intern, during which I became quite interested in biomedical research. I systematically explored several areas of multi-omics analysis and worked on a few related projects.</p>
 <p>I particularly enjoy digging through omics data to identify important genes and pathways. Whether it&#x27;s finding potential therapeutic targets or figuring out the molecular mechanisms of a disease, I get the same sense of satisfaction that a detective might get from tracking down a suspect.</p>
