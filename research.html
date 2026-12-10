@@ -28,6 +28,8 @@
 <div class="research-project">
 <div>
 <p>PICODGC builds on phylogenetically independent contrasts (PIC) by incorporating outlier detection and nonparametric tests to identify potential large evolutionary jumps in biological traits.</p>
+<p>The question I wanted to answer was whether two traits tend to evolve together across the tree, or whether a single jump is driving the apparent relationship. If both traits shift sharply on one branch, that event can produce an extreme contrast in both traits and make the Pearson correlation look strong even when the other contrasts show little association.</p>
+<p>PICODGC screens the contrasts for outliers and switches to Spearman’s rank-based correlation when it flags an influential one. This limits the influence of the jump’s magnitude while keeping the contrast in the analysis.</p>
 <p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR (<a href="https://www.biorxiv.org/lookup/doi/10.64898/2026.10.12.758557">article</a> / <a href="https://github.com/Dreabder/patchASR">github</a>), developed by my colleague Yuki (not Japanese).</p>
 </div>
 <figure class="picodgc-figure">
