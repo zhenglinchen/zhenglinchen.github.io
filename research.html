@@ -59,7 +59,7 @@
   </div>
   <figcaption>Illustration. PIC turns the difference between sister lineages into a contrast. A large jump in both traits can yield one extreme point that dominates Pearson correlation. When PICODGC flags an influential outlier, it uses Spearman’s rank-based test so the jump’s magnitude has less influence on the inferred association.</figcaption>
 </figure>
-<p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR, developed by my colleague <a href="https://doi.org/10.64898/2026.10.12.758557">Yuki</a> (not Japanese).</p>
+<p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR (<a href="https://www.biorxiv.org/lookup/doi/10.64898/2026.10.12.758557">article</a> / <a href="https://github.com/Dreabder/patchASR">github</a>), developed by my colleague Yuki (not Japanese).</p>
 <h3 id="robpvru"><a href="https://doi.org/10.1093/evolut/qpag050">ROBPVRU</a></h3>
 <p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
 <p>First, conventional PVR may overlook phylogenetic autocorrelation in predictor variables. To address this, we developed PVRU, which takes the union of the phylogenetic eigenvector sets selected for both response and predictor variables.</p>
