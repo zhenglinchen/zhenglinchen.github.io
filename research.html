@@ -66,7 +66,7 @@
 <p>Second, evolutionary jumps under certain extreme phylogenetic tree structures can have a substantial influence on estimated relationships. ROBPVRU addresses this problem by replacing ordinary least-squares regression with robust regression.</p>
 <figure class="robpvru-figure">
   <p class="robpvru-equation" aria-label="Y equals beta zero plus beta one times X plus a weighted sum of eigenvectors in the union plus epsilon">
-    <i>Y</i> = β₀ + β₁<i>X</i> + ∑<sub><i>j</i> ∈ <i>E</i><sub>Y</sub> ∪ <i>E</i><sub>X</sub></sub> γ<sub><i>j</i></sub><i>e</i><sub><i>j</i></sub> + ε
+    <i>Y</i> = β₀ + β₁<i>X</i> + ∑<sub><i>j</i> ∈ <i>E</i><sub>XY</sub></sub> γ<sub><i>j</i></sub><i>e</i><sub><i>j</i></sub> + ε
   </p>
   <svg viewBox="0 0 360 160" role="img" aria-labelledby="union-title union-desc">
     <title id="union-title">Union of eigenvectors selected for Y and X</title>
@@ -81,9 +81,9 @@
     </g>
     <text x="122" y="71">E<tspan baseline-shift="sub" font-size="10">Y</tspan></text>
     <text x="238" y="71">E<tspan baseline-shift="sub" font-size="10">X</tspan></text>
-    <text x="180" y="147">E<tspan baseline-shift="sub" font-size="10">Y</tspan> ∪ E<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+    <text x="180" y="147">E<tspan baseline-shift="sub" font-size="10">XY</tspan></text>
   </svg>
-  <figcaption>The robust regression includes every phylogenetic eigenvector selected for either <i>Y</i> or <i>X</i>. Each shared eigenvector enters the model once.</figcaption>
+  <figcaption><i>E</i><sub>XY</sub> = <i>E</i><sub>Y</sub> ∪ <i>E</i><sub>X</sub> is the set of phylogenetic eigenvectors included in the robust regression. Each shared eigenvector enters the model once.</figcaption>
 </figure>
 </section>
 <section><h2>Biomedical research</h2>
