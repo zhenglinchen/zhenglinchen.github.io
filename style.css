@@ -72,3 +72,28 @@ footer { border-top: 1px solid var(--border); padding-top: 1rem; font: .8rem/1.5
 .picodgc-panels .jump-line { stroke: #9C5D35; stroke-width: 4; }
 .picodgc-panels .jump-dot { fill: #9C5D35; }
 .picodgc-figure figcaption { max-width: 72ch; font-size: .925rem; }
+
+.robpvru-figure {
+  margin: 1.25rem 0 1.5rem;
+  padding: .8rem 0;
+  border-block: 1px solid var(--border);
+}
+
+.robpvru-equation {
+  max-width: none;
+  margin: 0 0 .5rem;
+  text-align: center;
+  font: clamp(.85rem, 3vw, 1rem)/1.8 var(--mono);
+}
+
+.robpvru-figure svg {
+  display: block;
+  width: min(100%, 23rem);
+  height: auto;
+  margin: 0 auto;
+  fill: var(--ink);
+  text-anchor: middle;
+  font: 13px var(--mono);
+}
+
+.robpvru-figure figcaption { max-width: 72ch; font-size: .925rem; }
