@@ -26,6 +26,39 @@
 <p>Most of my PhD, however, was spent working on phylogenetic comparative methods. I led the development of two methods and their associated software packages, PICODGC and ROBPVRU.</p>
 <h3>PICODGC</h3>
 <p>PICODGC builds on phylogenetically independent contrasts (PIC) by incorporating outlier detection and nonparametric tests to identify potential large evolutionary jumps in biological traits.</p>
+<figure class="picodgc-figure">
+  <div class="picodgc-panels">
+    <svg viewBox="0 0 300 170" role="img" aria-labelledby="jump-title jump-desc">
+      <title id="jump-title">A jump on an internal branch</title>
+      <desc id="jump-desc">A highlighted branch leads to a clade where both traits have shifted.</desc>
+      <text x="12" y="22">A jump on the tree</text>
+      <path class="tree" d="M18 91H50M50 57V125M50 57H110M110 43V71M110 43H151M110 71H151M151 36V50M151 64V78M151 36H188M151 50H188M151 64H188M151 78H188M50 125H110M110 111V139M110 111H151M110 139H151M151 104V118M151 132V146M151 104H188M151 118H188M151 132H188M151 146H188"/>
+      <path class="jump-line" d="M50 57H110"/>
+      <text class="annotation" x="198" y="60">Both traits</text>
+      <text class="annotation" x="198" y="76">shift in this clade</text>
+    </svg>
+    <svg viewBox="0 0 300 170" role="img" aria-labelledby="pic-title pic-desc">
+      <title id="pic-title">A large contrast in both traits</title>
+      <desc id="pic-desc">Most contrasts cluster near zero with little apparent association. A single contrast is far to the upper right.</desc>
+      <text x="12" y="22">The jump in PIC space</text>
+      <path class="axis" d="M48 37V135H280"/>
+      <path class="zero" d="M104 38V134M49 99H279"/>
+      <g class="contrasts">
+        <circle cx="74" cy="107" r="3"/><circle cx="78" cy="87" r="3"/>
+        <circle cx="88" cy="113" r="3"/><circle cx="89" cy="96" r="3"/>
+        <circle cx="95" cy="82" r="3"/><circle cx="97" cy="103" r="3"/>
+        <circle cx="105" cy="91" r="3"/><circle cx="108" cy="111" r="3"/>
+        <circle cx="115" cy="83" r="3"/><circle cx="116" cy="102" r="3"/>
+        <circle cx="125" cy="94" r="3"/><circle cx="133" cy="108" r="3"/>
+      </g>
+      <circle class="jump-dot" cx="254" cy="49" r="5"/>
+      <text class="annotation" x="193" y="52">Outlier</text>
+      <text class="annotation" x="130" y="157">PIC (trait X)</text>
+      <text class="annotation" transform="translate(22 127) rotate(-90)">PIC (trait Y)</text>
+    </svg>
+  </div>
+  <figcaption>Illustration. PIC turns the difference between sister lineages into a contrast. A large jump in both traits can yield one extreme point that dominates Pearson correlation. When PICODGC flags an influential outlier, it uses Spearman’s rank-based test so the jump’s magnitude has less influence on the inferred association.</figcaption>
+</figure>
 <p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR, developed by my colleague Yuki (not Japanese).</p>
 <h3>ROBPVRU</h3>
 <p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
