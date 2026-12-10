@@ -97,3 +97,19 @@ footer { border-top: 1px solid var(--border); padding-top: 1rem; font: .8rem/1.5
 }
 
 .robpvru-figure figcaption { max-width: 72ch; font-size: .925rem; }
+
+.research-project {
+  display: grid;
+  gap: 0 1.75rem;
+  align-items: start;
+}
+
+.research-project > figure { margin-top: 0; }
+
+@media (min-width: 49rem) {
+  .research-project {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  }
+
+  .research-project .picodgc-panels { grid-template-columns: 1fr; }
+}
