@@ -60,10 +60,33 @@
   <figcaption>Illustration. PIC turns the difference between sister lineages into a contrast. A large jump in both traits can yield one extreme point that dominates Pearson correlation. When PICODGC flags an influential outlier, it uses Spearman’s rank-based test so the jump’s magnitude has less influence on the inferred association.</figcaption>
 </figure>
 <p>While working on PICODGC, we also found that PIC estimates can become unreliable when evolutionary jumps occur on terminal branches of a phylogenetic tree. This problem was later addressed by patchASR, developed by my colleague Yuki (not Japanese).</p>
-<h3>ROBPVRU</h3>
+<h3 id="robpvru">ROBPVRU</h3>
 <p>This project started with two problems we encountered when using phylogenetic eigenvector regression (PVR).</p>
 <p>First, conventional PVR may overlook phylogenetic autocorrelation in predictor variables. To address this, we developed PVRU, which takes the union of the phylogenetic eigenvector sets selected for both response and predictor variables.</p>
 <p>Second, evolutionary jumps under certain extreme phylogenetic tree structures can have a substantial influence on estimated relationships. ROBPVRU addresses this problem by replacing ordinary least-squares regression with robust regression.</p>
+<figure class="robpvru-figure">
+  <p class="robpvru-equation" aria-label="Y equals beta zero plus beta one times X plus a weighted sum of eigenvectors in the union plus epsilon">
+    <i>Y</i> = β₀ + β₁<i>X</i> + ∑<sub><i>j</i> ∈ <i>E</i><sub>Y</sub> ∪ <i>E</i><sub>X</sub></sub> γ<sub><i>j</i></sub><i>e</i><sub><i>j</i></sub> + ε
+  </p>
+  <svg viewBox="0 0 360 160" role="img" aria-labelledby="union-title union-desc">
+    <title id="union-title">Union of eigenvectors selected for Y and X</title>
+    <desc id="union-desc">Two overlapping circles represent eigenvectors selected for Y and for X. Both circles are fully shaded. Shared eigenvectors enter the model once.</desc>
+    <g fill="#DDDCCB">
+      <circle cx="130" cy="67" r="57"/>
+      <circle cx="230" cy="67" r="57"/>
+    </g>
+    <g fill="none" stroke="#666E42">
+      <circle cx="130" cy="67" r="57"/>
+      <circle cx="230" cy="67" r="57"/>
+    </g>
+    <text x="122" y="60">E<tspan baseline-shift="sub" font-size="10">Y</tspan></text>
+    <text x="122" y="81">Selected for Y</text>
+    <text x="238" y="60">E<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+    <text x="238" y="81">Selected for X</text>
+    <text x="180" y="147">Shaded region: E<tspan baseline-shift="sub" font-size="10">Y</tspan> ∪ E<tspan baseline-shift="sub" font-size="10">X</tspan></text>
+  </svg>
+  <figcaption>The robust regression includes every phylogenetic eigenvector selected for either <i>Y</i> or <i>X</i>. Each shared eigenvector enters the model once.</figcaption>
+</figure>
 </section>
 <section><h2>Biomedical research</h2>
 <p>I spent about a year in industry as an intern, during which I became quite interested in biomedical research. I systematically explored several areas of multi-omics analysis and worked on a few related projects.</p>
